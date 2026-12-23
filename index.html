@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pitching workload board</title>
+<meta name="claude:search" content="A baseball pitching dashboard mockup built on public 2026 MLB data for one club's staff. Pick any game date to see each reliever's pitch limit, arm-load charts and acute-to-chronic ratios, Arsenal+ with results shrunk in, the opposing lineup graded by matchup with count-by-count pitch calling, and every reliever ranked against every spot in the opposing order, calibrated on games the model never saw, with pitch limits and ranking uncertainty. Simulated club data streams are labelled. Navy and red interface with a methods page citing sports-science research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="strip"><div class="wrap" style="padding-inline:max(4vw,16px)"><span class="brand">Pitching workload</span></div></header>
+  <section class="band zone"><div class="wrap"><h1>Loading the 2026 staff…</h1><p class="muted" id="load-prog">Fetching public Statcast and MLB Stats API data.</p></div></section>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/vue@3.4.38/dist/vue.global.prod.js"></script>
+<script src="evidence.js"></script>
+<script src="workload.js"></script>
+<script src="engine.js"></script>
+<script src="internal.js"></script>
+<script src="rank.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
